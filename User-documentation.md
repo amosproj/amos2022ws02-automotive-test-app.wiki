@@ -3,14 +3,14 @@ In this user documentation you find information about how to use our app.
 ## Landing Page 
 <img src="https://user-images.githubusercontent.com/98586494/204524811-6edd7ad1-4634-4751-8222-ae11cda73d8f.png" width=25% height=25%><br />
 On our landing page you can see all different areas our app covers in one spot. With one click on a tile you can enter the specified area.
-To make this more user friendly we choose to give every tile a certain colour and symbole.
+To make this more user friendly we choose to give every tile a certain colour and symbol.
 
 ## Navigation area
 <p>
  <img src="https://user-images.githubusercontent.com/98586494/204562766-3be3734b-6b35-4ac7-9a83-e2e8a42f13aa.png" width=25% height=25%>
  <img src="https://user-images.githubusercontent.com/98586494/204528281-d08ffafc-3936-48d7-96d5-532689a81a7d.png" width=25% height=27%>
 </p>
-In the navigation area you can simulate a navigation. You can start it by clicking the "start navigation" button and end it with the "stop navigation" button. It is also possible to delay both of these actions by choosing a delay of 30 sec or 1 min in the right upper corner. So it will start as a background task. When the pin icon turns green in the right side of the upper bar you can notice a running navigation. This is visible on every page in our app. It will change back to red when the navigation is stopped.
+In the navigation area you can simulate a navigation. You can start it by clicking the "start navigation" button and end it with the "stop navigation" button. It is also possible to delay both of these actions by choosing a delay of 30 sec or 1 min in the right upper corner. So it will start as a background task. When the pin icon turns green on the right side of the upper bar you can notice a running navigation. This is visible on every page in our app. It will change back to red when the navigation is stopped.
 
 ## Steering Wheel area
 <p>
