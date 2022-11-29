@@ -2,22 +2,22 @@ In this user documentation you find information about how to use our app.
 
 ## Landing Page 
 <img src="https://user-images.githubusercontent.com/98586494/204524811-6edd7ad1-4634-4751-8222-ae11cda73d8f.png" width=25% height=25%><br />
-In our landing page you can see all different areas our app covers in one spot. With one click on a tile you can enter the specified area.
+On our landing page you can see all different areas our app covers in one spot. With one click on a tile you can enter the specified area.
 To make this more user friendly we choose to give every tile a certain colour and symbole.
 
 ## Navigation area
 <p>
- <img src="https://user-images.githubusercontent.com/98586494/204553509-0694e0fa-7c07-4773-806a-062cf61c7507.png" width=25% height=25%>
+ <img src="https://user-images.githubusercontent.com/98586494/204562766-3be3734b-6b35-4ac7-9a83-e2e8a42f13aa.png" width=25% height=25%>
  <img src="https://user-images.githubusercontent.com/98586494/204528281-d08ffafc-3936-48d7-96d5-532689a81a7d.png" width=25% height=27%>
 </p>
-In the navigation area you can simulate a navigation. You can start it by clicking the "start navigation" button and end it with the "stop navigation" button. It is also possible to delay these both actions by choosing a delay of 30 sec or 1 min in the right upper corner. So it will start as a background task. You can notice a running navigation on every page in our app when the pin icon turns green in the right side of the upper bar. It will change back to red when the navigation is stopped.
+In the navigation area you can simulate a navigation. You can start it by clicking the "start navigation" button and end it with the "stop navigation" button. It is also possible to delay both of these actions by choosing a delay of 30 sec or 1 min in the right upper corner. So it will start as a background task. When the pin icon turns green in the right side of the upper bar you can notice a running navigation. This is visible on every page in our app. It will change back to red when the navigation is stopped.
 
 ## Steering Wheel area
 <p>
  <img src="https://user-images.githubusercontent.com/98586494/204553716-123e9833-bf62-4da7-af22-1421aff29c64.png" width=25% height=25%>
  <img src="https://user-images.githubusercontent.com/98586494/204549207-04d9c1ff-7408-4b50-833f-6a0369308b92.png" width=25% height=25%>
 </p>
-The steering wheel area has two modi between which you can switch with the toggle button in the upper right corner. The default modus is functionality. Thereby, you can press the different buttons on the steering wheel. To get information, which actions the buttons trigger, you need to switch to the description modus. Here you get information about them, when you you click them. The description fades away after a while or will be replaced by a new text if another button is pressed. You get back to the functionality modus by clicking the toggle button again.
+The steering wheel area has two modes between which you can switch with the toggle button in the upper right corner. The default mode is "functionality" where you can press the different buttons on the steering wheel. To get information, which actions the buttons trigger, you need to switch to the "description" mode. Here you get information about the functions simply by clicking on them. The description fades away after a while or will be replaced by a new text if another button is pressed. You get back to the functionality mode by pressing the toggle button again.
 
 ## Media Play area
 TBD
