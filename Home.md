@@ -5,3 +5,5 @@ The mission of this project is to develop a functioning Android Automotive test 
 # User documentation
 In this [user documentation](https://github.com/amosproj/amos2022ws02-automotive-test-app/wiki/User-documentation) you will find information about how to use our app.
 
+# Build Documentation
+In this [build documentation](https://github.com/amosproj/amos2022ws02-automotive-test-app/wiki/Build-Documentation) you will find information about how to build, deploy and test our app.
