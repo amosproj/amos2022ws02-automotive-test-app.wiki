@@ -26,6 +26,11 @@ TBD
 TBD
 
 ## Power Management area
+<img src = "https://user-images.githubusercontent.com/115479826/205970813-8da1f6da-24a1-4d3a-bd33-cb7cd704cc6a.png"  width=25% height=25%><br />
+The Power Management area shows three buttons. By clicking the "turn display off" button it should be possible to switch the display off. By clicking the "enable standby" button the system should be set in stand by mode. The "mute system" button owns two functions: clicking the button for the first time mutes the system. You can unmute the system by pressing the button again.
+With the delay button above, it should be possible to trigger all of these actions immediately, after 30 seconds and after one minute.
+The functionality of these buttons is going to be implemented soon.
+
 TBD
 
 ## App Settings area
