@@ -1,7 +1,7 @@
 In this user documentation you find information about how to use our app.
 
 ## Landing Page 
-<img src="https://user-images.githubusercontent.com/98586494/204524811-6edd7ad1-4634-4751-8222-ae11cda73d8f.png" width=25% height=25%><br />
+<img src="https://user-images.githubusercontent.com/115479826/205969669-7963b6af-7b53-4f52-a5da-0ed08804ba92.png" width=25% height=25%><br />
 On our landing page you can see all different areas our app covers in one spot. With one click on a tile you can enter the specified area.
 To make this more user friendly we choose to give every tile a certain colour and symbol.
 
@@ -26,6 +26,12 @@ TBD
 TBD
 
 ## Power Management area
+TBD
+
+## App Settings area
+TBD
+
+## Timer area
 TBD
 
 
