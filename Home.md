@@ -7,3 +7,6 @@ In this [user documentation](https://github.com/amosproj/amos2022ws02-automotive
 
 # Build Documentation
 In this [build documentation](https://github.com/amosproj/amos2022ws02-automotive-test-app/wiki/Build-Documentation) you will find information about how to build, deploy and test our app.
+
+# Design Documentation
+In this [design documentation](https://github.com/amosproj/amos2022ws02-automotive-test-app/wiki/Design-Documentation) you will find information about the structure of our app classes.
