@@ -40,7 +40,9 @@ By pressing the PTT button, the app simulates speech interaction when a steering
 
 
 ## App Settings area
-TBD
+<img src = "https://user-images.githubusercontent.com/115479826/207081461-bd07971f-6015-4c6a-847f-2f3a408fb6bf.png" width = 25% height = 25%> <br/>
+In this area you see all possibilities to adjust app settings. At the moment it is possible to switch between day and night mode.
+
 
 ## Timer area
 TBD
