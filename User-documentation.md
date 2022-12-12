@@ -33,7 +33,11 @@ The Power Management area shows three buttons. By clicking the "turn display off
 With the delay button above, it should be possible to trigger all of these actions immediately, after 30 seconds and after one minute.
 The functionality of these buttons is going to be implemented soon.
 
-TBD
+## Speech Assistant area
+<img src = "https://user-images.githubusercontent.com/115479826/207076510-2433037d-5887-4c69-98fd-65acc0a63cc0.png" width = 25% height = 25%><br/>
+In the Speech Assistant area you can simulate an speech announcement. You can decide, whether you want to trigger a tap-to-talk (TTT) or push-to-talk (PTT) speech interaction.
+By pressing the PTT button, the app simulates speech interaction when a steering wheel knob is pressed, whereas by pressing the TTT button, the app simulates speech interaction when a software button is pressed. In both cases the system listens to what is being that and confirms unterstanding the speech input by a short audio sound.
+
 
 ## App Settings area
 TBD
