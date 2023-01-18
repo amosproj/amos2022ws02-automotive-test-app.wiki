@@ -47,6 +47,9 @@ In this area you see all possibilities to adjust app settings. At the moment it 
 ## Timer area
 TBD
 
+## Test Drive Area
+<img src = "https://user-images.githubusercontent.com/115479826/213140786-db9c42b1-2906-4bda-9d89-fe1ae2050830.png" width = 25% height = 25%> <br/>
+In this area you are able to start and stop recording a test drive.
 
 
 
