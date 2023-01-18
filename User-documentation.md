@@ -2,16 +2,19 @@ In this user documentation you find information about how to use our app.
 
 ## Landing Page 
 
-<img src="https://user-images.githubusercontent.com/115479826/205969669-7963b6af-7b53-4f52-a5da-0ed08804ba92.png" width=25% height=25%><br />
-On our landing page you can see all different areas our app covers in one spot. With one click on a tile you can enter the specified area.
-To make this more user friendly we choose to give every tile a certain colour and symbol.
+<img src="https://user-images.githubusercontent.com/115479826/213303045-b2e9a6f8-a917-494e-8ff0-58deab89b7fa.png" width=25% height=25%><br />
 
+On our landing page you can see all different areas our app covers in by swiping to the left. With one click on a tile you can enter the specified area.
+To make this more user friendly we choose to give every tile a certain colour and characteristic symbol.
+
+***
 ## Navigation area
 <p>
  <img src="https://user-images.githubusercontent.com/34950558/206464087-cfce664b-e68b-4b2b-8714-2088d26fc586.png" width=25% height=25%>
  <img src="https://user-images.githubusercontent.com/98586494/204528281-d08ffafc-3936-48d7-96d5-532689a81a7d.png" width=25% height=27%>
 </p>
-In the navigation area you can simulate a navigation. You can start it by clicking the "start navigation" button and end it with the "stop navigation" button. It is also possible to delay both of these actions by choosing a delay of 30 sec or 1 min in the right upper corner. So it will start as a background task. When the pin icon turns green on the right side of the upper bar you can notice a running navigation. This is visible on every page in our app. It will change back to red when the navigation is stopped.
+
+In the navigation area you can simulate starting and stopping a navigation. You can start it by clicking the "start navigation" button and end it by clicking the "stop navigation" button. It is also possible to delay both of these actions by choosing a delay of 30 seconds or 1 minute in the right upper corner. So it will start as a background task. When the pin icon turns green on the right side of the upper bar you can notice a running navigation. This is visible on every page in our app. It will change back to red when the navigation is stopped.
 By clicking the "speech announcement" button a dummy navigation speech command will be played after the selected delay.
 
 ## Steering Wheel area
@@ -38,27 +41,15 @@ The functionality of these buttons is going to be implemented soon.
 In the Speech Assistant area you can simulate an speech announcement. You can decide, whether you want to trigger a tap-to-talk (TTT) or push-to-talk (PTT) speech interaction.
 By pressing the PTT button, the app simulates speech interaction when a steering wheel knob is pressed, whereas by pressing the TTT button, the app simulates speech interaction when a software button is pressed. In both cases the system listens to what is being said and confirms unterstanding the speech input by a short audio sound.
 
+## Timer area
+Currently, the Timer area has no functionality.
 
 ## App Settings area
 <img src = "https://user-images.githubusercontent.com/115479826/207081461-bd07971f-6015-4c6a-847f-2f3a408fb6bf.png" width = 25% height = 25%> <br/>
-In this area you see all possibilities to adjust app settings. At the moment it is possible to switch between day and night mode.
-
-
-## Timer area
-TBD
+In this area you see all possibilities to adjust app settings. At the moment it is possible to switch between day and night mode by clicking the toggle button.
 
 ## Test Drive Area
 <img src = "https://user-images.githubusercontent.com/115479826/213140786-db9c42b1-2906-4bda-9d89-fe1ae2050830.png" width = 25% height = 25%> <br/>
 In this area you are able to start and stop recording a test drive.
 
-
-
-
-
-
-
-
-
-
-
-
+````
