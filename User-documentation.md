@@ -37,6 +37,7 @@ The Media Browser Service should be used in order to simulate a media source. Th
 <p>
 <img src="https://user-images.githubusercontent.com/115479826/213741267-fb95ddea-2629-49de-8dd7-3e8d1d6a06af.png" width=25% height=25%>
 </p>
+The Vehicle Properties area has several functions. On the one hand, you are able to see the current battery level of your car. On the other hand, it is possible to select a battery level under which the app should warn you about low battery. If the battery level of your car drops below your self selected level, a message is shown immediately, after 30 seconds or after 1 minute. In addition, it is possible to choose a vehicle identifier number by typing it in the vehicle number tile at the bottom of the area.
 
 
 
@@ -63,7 +64,8 @@ In this area you see all possibilities to adjust app settings. At the moment it 
 <p>
  <img src = "https://user-images.githubusercontent.com/115479826/213140786-db9c42b1-2906-4bda-9d89-fe1ae2050830.png" width = 25% height = 25%>
  <img src = "https://user-images.githubusercontent.com/115479826/213749239-434e4de4-ceb9-4311-a144-f16adbe7a011.png" width = 25% height = 25%> 
+ <img src = "https://user-images.githubusercontent.com/115479826/213861223-73123130-59b9-4640-84a8-3e545b975923.png" width = 25% height = 25%> 
 </p>
-In this area you are able to start and stop recording a test drive by clicking the big toggle button. During a test drive all events that occur concerning the vehicle properties should be logged in a list having the following columns: ID, EventName, VehiclePropertyID, Value, Time. At the moment, the events EV_Battery _Level, Fuel_Level, Fuel_Level_Low and Gear_Selection are logged when you start recording a test drive. After you stopped the recording, nor more events are logged and the just finished test drive appears in a list of recordings just under the toggle button.
+In this area you are able to start and stop recording a test drive by clicking the big toggle button. During a test drive all events that occur concerning the vehicle properties should be logged in a list having the following columns: ID, EventName, VehiclePropertyID, Value, Time. At the moment, the events EV_Battery _Level, Fuel_Level, Fuel_Level_Low and Gear_Selection are logged when you start recording a test drive. After you stopped the recording, nor more events are logged and the just finished test drive appears in a list of recordings just under the toggle button. By clicking on a previously recorded test drive, a list of all events that occurred during this test drive is shown.
 
 
