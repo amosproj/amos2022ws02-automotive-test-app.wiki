@@ -27,7 +27,7 @@ The steering wheel area has two modes between which you can switch with the togg
 
 ## Vehicle Properties area
 <p>
-<![grafik](https://user-images.githubusercontent.com/98586494/216094181-ec9dfc77-234e-406c-b375-a1a9d17207a5.png) width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/98586494/216094634-54764cf2-4c2c-46e9-863e-9e07ce3fc8a5.png" width=25% height=25%>
 </p>
 The Vehicle Properties area has several functions. On the one hand, you are able to see the current battery level of your car. On the other hand, it is possible to select a battery level under which the app should warn you about low battery. If the battery level of your car drops below your self selected level, a message is shown immediately, after 30 seconds or after 1 minute. In addition, it is possible to choose a vehicle identifier number by typing it in the vehicle number tile at the bottom of the area.
 
