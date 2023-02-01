@@ -25,14 +25,6 @@ By clicking the "speech announcement" button a dummy navigation speech command w
 </p>
 The steering wheel area has two modes between which you can switch with the toggle button in the upper right corner. The default mode is "functionality" where you can press the different buttons on the steering wheel. To get information, which actions the buttons trigger, you need to switch to the "description" mode. Here you get information about the functions simply by clicking on them. The description fades away after a while or will be replaced by a new text if another button is pressed. You get back to the functionality mode by pressing the toggle button again. In addition, it is possible to add customized sequences of steering wheel buttons. When you click on the toggle button in the upper left corner it changes to the activated state. As long as the button is activated, it records every steering wheel button that is pressed into a sequence. As soon as you click the button again, the button is deactivated and the sequence is saved in the list of available sequences. You can reach this list  by clicking the sequences button in the middle.
 
-## Media Play area
-<p>
-<img src="https://user-images.githubusercontent.com/115479826/213735484-f4c95bc4-d79e-49e1-b2dd-3f53c65709db.png" width=25% height=25%>
-</p>
-In the Media Play area you can see a toggle button, which doesn't own a function yet.
-In the future, the Media Browser Service should be activated by clicking the toggle button. As soon as the Media Browser Service is activated, all events from the Media Browser Service are logged in the terminal window with an identifier that identify them as Media Browser Service logs. As soon as the Media Browser Service is deactivated, no events are logged anymore. 
-The Media Browser Service should be used in order to simulate a media source. Therefore, three sample songs are stored in our app that can be played when the Media Browser Service was chosen as the desired media source from the user.
-
 ## Vehicle Properties area
 <p>
 <img src="https://user-images.githubusercontent.com/115479826/213741267-fb95ddea-2629-49de-8dd7-3e8d1d6a06af.png" width=25% height=25%>
