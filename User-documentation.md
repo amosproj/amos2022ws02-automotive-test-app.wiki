@@ -43,7 +43,7 @@ The Vehicle Properties area has several functions. On the one hand, you are able
 <img src = "https://user-images.githubusercontent.com/115479826/207076510-2433037d-5887-4c69-98fd-65acc0a63cc0.png" width = 25% height = 25%><br/>
 In the Speech Assistant area you can simulate an speech announcement. You can decide, whether you want to trigger a tap-to-talk (TTT) or push-to-talk (PTT) speech interaction.
 By pressing the PTT button, the app simulates speech interaction when a steering wheel knob is pressed, whereas by pressing the TTT button, the app simulates speech interaction when a software button is pressed. In both cases the system listens to what is being said and confirms unterstanding the speech input by a short audio sound.
-The area also owns a delay button, with which it should be possible to delay both of these actions by choosing a delay of 30 seconds or 1 minute. This function is going to be implemented soon.
+The area also owns a delay button, with which it should be possible to delay both of these actions by choosing a delay of 30 seconds or 1 minute.
 
 ## Timer area
 In this area you are able to see which actions have been triggered in the app that is being tested and how long they took, so that you can check if the app that is being tested complies with the requirements of the customer. When you are testing an app, a list with the columns ActionID, Description, Start, End and Duration appears, in which all actions and their durations are logged. The list only shows actions that have a start AND end intent.
