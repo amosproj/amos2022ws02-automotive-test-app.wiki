@@ -39,14 +39,6 @@ The Media Browser Service should be used in order to simulate a media source. Th
 </p>
 The Vehicle Properties area has several functions. On the one hand, you are able to see the current battery level of your car. On the other hand, it is possible to select a battery level under which the app should warn you about low battery. If the battery level of your car drops below your self selected level, a message is shown immediately, after 30 seconds or after 1 minute. In addition, it is possible to choose a vehicle identifier number by typing it in the vehicle number tile at the bottom of the area.
 
-
-
-## Power Management area
-<img src = "https://user-images.githubusercontent.com/115479826/205970813-8da1f6da-24a1-4d3a-bd33-cb7cd704cc6a.png"  width=25% height=25%><br />
-The Power Management area shows three buttons. By clicking the "turn display off" button it should be possible to switch the display off. By clicking the "enable standby" button the system should be set in stand by mode. The "mute system" button owns two functions: clicking the button for the first time mutes the system. You can unmute the system by pressing the button again.
-With the delay button above, it should be possible to trigger all of these actions immediately, after 30 seconds and after one minute.
-The functionality of these buttons is going to be implemented soon.
-
 ## Speech Assistant area
 <img src = "https://user-images.githubusercontent.com/115479826/207076510-2433037d-5887-4c69-98fd-65acc0a63cc0.png" width = 25% height = 25%><br/>
 In the Speech Assistant area you can simulate an speech announcement. You can decide, whether you want to trigger a tap-to-talk (TTT) or push-to-talk (PTT) speech interaction.
