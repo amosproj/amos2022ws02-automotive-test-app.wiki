@@ -2,7 +2,8 @@ In this user documentation you find information about how to use our app.
 
 ## Landing Page 
 
-<img src="https://user-images.githubusercontent.com/115479826/213303045-b2e9a6f8-a917-494e-8ff0-58deab89b7fa.png" width=25% height=25%><br />
+<img src="https://user-images.githubusercontent.com/115479826/217083363-c4e68250-1669-4dea-a92f-b4978efa005d.png" width=25% height=25%><br />
+
 
 On our landing page you can see all different areas our app covers in by swiping to the left. With one click on a tile you can enter the specified area.
 To make this more user friendly we choose to give every tile a certain colour and characteristic symbol. In general, the app owns a backward-button that allows you to reach the previous page, wherever you are in the app.
